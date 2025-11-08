@@ -1,5 +1,4 @@
-# Hadoop Educational Docker Image (`hadoop-image-edu`)
-
+# Hadoop Educational Docker Image
 This Docker image provides a preconfigured single-node Hadoop 3.3.6 environment for educational purposes. 
 It was created specifically for Mme Fatma Siala to simplify learning and testing Hadoop without manual setup.
 
